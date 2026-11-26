@@ -1,6 +1,7 @@
 "$schema" = 'https://starship.rs/config-schema.json'
 
 format = """
+$os\
 $username\
 $hostname\
 $directory\
@@ -8,9 +9,11 @@ $git_branch\
 $git_state\
 $git_status\
 $cmd_duration\
-$line_break\
 $python\
-$character"""
+$cpp \
+$line_break \
+$character\
+"""
 
 add_newline = false
 
@@ -18,10 +21,10 @@ add_newline = false
 style = "blue"
 
 [line_break]
-disabled = true
+disabled = false
 
 [character]
-success_symbol = "[❯](purple)"
+success_symbol = "[❯](#a3aed2)"
 error_symbol = "[❯](red)"
 vimcmd_symbol = "[❮](green)"
 
@@ -66,8 +69,29 @@ deleted = "​"
 modified = "​"
 renamed = "​"
 
+[username]
+format = '[$user ]($style)'
+style_user = 'bold blue'
+show_always = false
+
+[os]
+format = '[ $symbol ]($style)'
+style = '#a3aed2'
+disabled = false
+
+[os.symbols]
+Debian = ""
+
 [python]
 format = "[$virtualenv]($style) "
 style = "bright-black"
 detect_extensions = []
 detect_files = []
+
+[cpp]
+symbol = ' '
+format = '[$symbol($version(-$name))]($style)'
+style = 'bright-black'
+detect_extensions = ['cpp', 'cc', 'cxx', 'c++', 'hpp', 'hh', 'hxx', 'h++', 'tcc']
+detect_files = []
+disabled = false
