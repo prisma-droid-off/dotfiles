@@ -1,0 +1,28 @@
+;;; -*- coding: utf-8 -*-
+
+;; ----- ido-last-directory-list -----
+(
+ ("/data/data/org.gnu.emacs/files/" . "News/")
+)
+
+;; ----- ido-work-directory-list -----
+(
+ "/data/data/org.gnu.emacs/files/"
+)
+
+;; ----- ido-work-file-list -----
+(
+ ".emacs"
+)
+
+;; ----- ido-dir-file-cache -----
+(
+ ("/data/data/org.gnu.emacs/files/" (1795732158037898600 . 1000000000) "#.newsrc-dribble#" ".emacs-core.el" ".bash_history" ".emacs~" "emacs-e0b33b7556c1e2e4bb6955bec80d50641480fbfdee7ed4f1f3f0d407b010473f.pdmp" ".#.emacs" "#.early-init.el#" ".#.early-init.el" "*scratch*" ".emacs" "News/" ".emacs.d/" "../" "./")
+
+ ("/data/data/org.gnu.emacs/" (1795716436418447232 . 1000000000) "lib" "shared_prefs/" "files/" "code_cache/" "cache/" "../" "./")
+
+ ("/data/data/org.gnu.emacs/files/News/" (1795726060797902962 . 1000000000) "drafts/" "../" "./")
+)
+
+;; ----- ido-unc-hosts-cache -----
+t

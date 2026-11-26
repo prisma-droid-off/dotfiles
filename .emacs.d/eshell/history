@@ -1,0 +1,19 @@
+echo $PATH
+echo $PATH
+echo $PATH
+ls
+rm -ft early-init.el 
+rm -fr early-init.el 
+ls
+ls
+pkg
+exec bash
+exit
+pkg
+pd
+ls
+rm -fr early-init.el~
+ls
+ls
+pkg
+exit
