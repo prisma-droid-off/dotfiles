@@ -1,5 +1,5 @@
 ;; -*- lexical-binding: t; -*-
-
+(package-initialize)
 ;; c-g := exits
 ;; c-x c-s := save
 ;; C-<space> visual-mode
@@ -7,7 +7,7 @@
 ;; C-k C-w cut
 ;; C-h a (help commands)
 ;; C-h ? (general help)
-;; C-h d
+;; C-h d; C-h f (docs function)
 
 (setq custom-file "~/.emacs-core.el")
 (load custom-file)
@@ -34,10 +34,14 @@
 ;; MELPA
 (add-to-list 'package-archives '("melpa" . "https://melpa.org/packages/") t)
 
+;; move-text
+(move-text-default-bindings)
+
 ;; SMEX
 (require 'smex)
 (global-set-key (kbd "M-x") 'smex)
 (global-set-key (kbd "M-X") 'smex-major-mode-commands)
-;; This is your old M-x.
 (global-set-key (kbd "C-c C-c M-x") 'execute-extended-command)
 
+;; keymaps
+(keymap-global-set "C-," 'duplicate-line)
