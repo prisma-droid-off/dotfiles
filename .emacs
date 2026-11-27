@@ -1,5 +1,12 @@
 ;; -*- lexical-binding: t; -*-
-(package-initialize)
+;;(package-initialize)
+;;(use-package multiple-cursors-core
+;;  :init
+;;  (load "multiple-cursors-core.el")
+;;)
+
+;; useful key-binds
+
 ;; c-g := exits
 ;; c-x c-s := save
 ;; C-<space> visual-mode
@@ -55,3 +62,5 @@
 (global-set-key (kbd "C->") 'mc/mark-next-like-this)
 (global-set-key (kbd "C-<") 'mc/mark-previous-like-this)
 (global-set-key (kbd "C-c C-<") 'mc/mark-all-like-this)
+;; allow to use enter in multi-cursor
+(define-key mc/keymap (kbd "<return>") nil)

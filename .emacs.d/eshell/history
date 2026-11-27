@@ -17,3 +17,14 @@ ls
 ls
 pkg
 exit
+ls
+ld -a
+ls -a
+bash
+pkg
+echo $PATH
+wget
+ls
+ls
+clear
+ls
