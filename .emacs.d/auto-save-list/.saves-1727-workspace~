@@ -1,2 +1,4 @@
 /root/dotfiles/.emacs
 /root/dotfiles/#.emacs#
+/root/dotfiles/.emacs-core.el
+/root/dotfiles/#.emacs-core.el#

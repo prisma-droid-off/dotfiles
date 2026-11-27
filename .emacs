@@ -8,6 +8,9 @@
 ;; C-h a (help commands)
 ;; C-h ? (general help)
 ;; C-h d; C-h f (docs function)
+;; ansi-term (eshell)
+;; Wdired C-X C-q
+;; Ref: https://www.gnu.org/software/emacs/manual/html_node/emacs/Wdired.html
 
 (setq custom-file "~/.emacs-core.el")
 (load custom-file)
@@ -45,3 +48,10 @@
 
 ;; keymaps
 (keymap-global-set "C-," 'duplicate-line)
+
+;; multiple-cursors
+(require 'multiple-cursors)
+(global-set-key (kbd "C-S-c C-S-c") 'mc/edit-lines)
+(global-set-key (kbd "C->") 'mc/mark-next-like-this)
+(global-set-key (kbd "C-<") 'mc/mark-previous-like-this)
+(global-set-key (kbd "C-c C-<") 'mc/mark-all-like-this)

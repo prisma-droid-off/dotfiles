@@ -9,7 +9,7 @@
      default))
  '(inhibit-startup-screen t)
  '(initial-frame-alist '((fullscreen . maximized)))
- '(package-selected-packages '(gruber-darker-theme move-text smex))
+ '(package-selected-packages '(gruber-darker-theme move-text multiple-cursors smex))
  '(truncate-lines t)
  '(vc-follow-symlinks t))
 (custom-set-faces
