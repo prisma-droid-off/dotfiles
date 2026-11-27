@@ -21,6 +21,7 @@
 
 (setq custom-file "~/.emacs-core.el")
 (load custom-file)
+(setq use-short-answers t)
 (setq display-line-numbers-type 'relative)
 (add-to-list 'default-frame-alist `(font . "JetBrains Mono-20"))
 

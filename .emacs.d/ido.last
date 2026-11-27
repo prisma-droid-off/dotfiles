@@ -2,7 +2,14 @@
 
 ;; ----- ido-last-directory-list -----
 (
+<<<<<<< HEAD
  ("/root/projects/" . "cpp/")
+=======
+ ("/home/prisma_droid/dotfiles/.config/" . "i3/")
+ ("/home/prisma_droid/dotfiles/" . ".config/")
+ ("/home/prisma_droid/" . "dotfiles/")
+ ("/root/projects/" . "asm/")
+>>>>>>> 84b3b2f (introduce i3 config)
  ("/" . "root/")
  ("/root/projects/cpp/" . "vedic/")
  ("/root/" . "projects/")
@@ -11,6 +18,9 @@
 
 ;; ----- ido-work-directory-list -----
 (
+ "/home/prisma_droid/dotfiles/.config/"
+ "/home/prisma_droid/dotfiles/.config/i3/"
+ "/home/prisma_droid/"
  "/root/"
  "/root/projects/cpp/vedic/"
  "/root/dotfiles/"
@@ -26,7 +36,19 @@
 
 ;; ----- ido-dir-file-cache -----
 (
+<<<<<<< HEAD
  ("/root/projects/cpp/vedic/" (27401 53705 176991 174000) ".#main.cpp" "../" "vedic" "./" "#main.cpp#" "main.cpp")
+=======
+ ("/root/" (27398 50365 660464 570000))
+
+ ("/home/prisma_droid/dotfiles/.config/" (27400 50883 157143 824000) "starship.toml" "./" "nvim/" "../")
+
+ ("/home/prisma_droid/dotfiles/" (27401 45162 873986 682000) ".config/" ".emacs" "./" ".emacs-core.el~" ".git/" "#.emacs#" "../" ".emacs-core.el" ".emacs.d/")
+
+ ("/home/prisma_droid/" (27400 50897 609143 316000) ".face" "Public/" "Workdir/" "Documents/" ".claude/" ".bash_history-01909.tmp" "m14x_firmware/" ".cache/" ".bash_history" ".face.icon" ".android/" ".ICEauthority" "Downloads/" ".bashrc" ".fontconfig/" ".pki/" ".config/" ".profile" ".var/" ".overture/" ".vscode/" "Desktop/" "Videos/" ".ssh/" ".vscode-oss-shared/" ".wget-hsts" ".bash_history-01619.tmp" ".emacs" "./" ".bash_aliases" ".idlerc/" ".npm/" ".gradle/" "Templates/" "dotfiles/" ".java/" "output/" ".gitconfig" ".gnupg/" ".vscode-oss/" ".mozilla/" "Pictures/" ".viminfo" ".bash_history-08166.tmp" ".copilot/" "Music/" ".sudo_as_admin_successful" ".local/" "../" ".emacs-core.el" ".vscode-shared/" ".emacs.d/" ".dotnet/" ".bash_logout")
+
+ ("/root/dotfiles/" (27401 35056 262321 327000) ".emacs-core.el" ".config/" "../" ".git/" ".emacs.d/" "./" ".emacs")
+>>>>>>> 84b3b2f (introduce i3 config)
 
  ("/root/" (27401 40625 112124 490000) "Music/" "Templates/" ".bash_history" ".emacs-core.el" ".bashrc" ".config/" "Public/" "Documents/" ".ssh/" "../" "Desktop/" "dotfiles/" "Videos/" "Downloads/" ".cache/" ".emacs.d/" "projects/" "./" "Pictures/" ".emacs" ".profile" ".dbus/" ".local/" ".ICEauthority" ".gitconfig" ".gnupg/")
 
