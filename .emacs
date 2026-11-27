@@ -2,17 +2,42 @@
 
 ;; c-g := exits
 ;; c-x c-s := save
+;; C-<space> visual-mode
+;; M-w copy
+;; C-k C-w cut
+;; C-h a (help commands)
+;; C-h ? (general help)
+;; C-h d
 
 (setq custom-file "~/.emacs-core.el")
 (load custom-file)
+(setq display-line-numbers-type 'relative)
+(add-to-list 'default-frame-alist `(font . "JetBrains Mono-20"))
+
+;; nuke word wrap ( make sure )
+(global-visual-line-mode 0)
+(setq-default toggle-truncate-lines t)
+(add-hook 'markdown-mode-hook (lambda () (setq truncate-lines t)))
+
+(auto-fill-mode 0)
 (tool-bar-mode 0)
 (menu-bar-mode 0)
+(scroll-bar-mode 0)
+(global-display-line-numbers-mode 1)
+
+;; IDO
+(setq ido-use-filename-at-point 'guess)
+(setq ido-enable-flex-matching t)
+(setq ido-everywhere t)
 (ido-mode 1)
-(ido-everywhere 1)
-(global-display-line-numbers-mode 1) 
 
-(add-to-list 'default-frame-alist `(font . "JetBrains Mono-20"))
-(setq warning-suppress-log-types '((files missing-lexbind-cookie)))
+;; MELPA
+(add-to-list 'package-archives '("melpa" . "https://melpa.org/packages/") t)
 
-(setq display-line-numbers 'relative)
-;;(setq touch-screen-display-keyboard t)
+;; SMEX
+(require 'smex)
+(global-set-key (kbd "M-x") 'smex)
+(global-set-key (kbd "M-X") 'smex-major-mode-commands)
+;; This is your old M-x.
+(global-set-key (kbd "C-c C-c M-x") 'execute-extended-command)
+
