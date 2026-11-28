@@ -23,7 +23,7 @@
 (load custom-file)
 (setq use-short-answers t)
 (setq display-line-numbers-type 'relative)
-(add-to-list 'default-frame-alist `(font . "JetBrains Mono-20"))
+(add-to-list 'default-frame-alist `(font . "JetBrains Mono-15"))
 
 ;; nuke word wrap ( make sure )
 (global-visual-line-mode 0)
