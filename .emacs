@@ -13,8 +13,7 @@
 ;; Wdired C-X C-q
 ;; Ref: https://www.gnu.org/software/emacs/manual/html_node/emacs/Wdired.html
 
-;; OS detection:
-
+;; initial setup
 (package-initialize)
 (require 'package)
 (add-to-list 'package-archives '("melpa" . "https://melpa.org/packages/") t)
@@ -36,8 +35,28 @@
 
 ;; move-text
 (use-package move-text
-  :config (move-text-default-bindings)
+cc  :config (move-text-default-bindings)
   :ensure t)
+
+;; packages that don't require setup.
+(dolist (mode '(cmake-mode lua-mode markdown-mode))
+  (unless (package-installed-p mode)
+  (package-install mode)))
+
+;;; dired
+(require 'dired-x)
+(setq dired-omit-files
+      (concat dired-omit-files "\\|^\\..+$"))
+(setq-default dired-dwim-target t)
+(setq dired-listing-switches "-alh")
+(setq dired-mouse-drag-files t)
+
+(defun enable-word-wrap ()
+  (interactive)
+  (toggle-word-wrap)
+  (global-visual-line-mode)
+  (toggle-truncate-lines 0)
+  )
 
 (when os-android
   (setq custom-file "~/.a-emacs-core.el")
@@ -50,6 +69,8 @@
   (global-set-key (kbd "C-c n") 'mc/mark-next-like-this)
   (global-set-key (kbd "C-c p") 'mc/mark-previous-like-this)
   (global-set-key (kbd "C-c m a") 'mc/mark-all-like-this)
+  (global-set-key (kbd "C-c s n") 'mc/skip-to-next-like-this)
+  (global-set-key (kbd "C-c s p") 'mc/skip-to-previous-like-this)
   ;; allow to use enter in multi-cursor
   (define-key mc/keymap (kbd "<return>") nil)
  )

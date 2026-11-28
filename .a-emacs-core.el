@@ -6,12 +6,14 @@
  ;; If there is more than one, they won't work right.
  '(custom-enabled-themes '(wombat))
  '(initial-buffer-choice t)
- '(package-selected-packages '(magit move-text multiple-cursors smex))
+ '(mc/always-run-for-all t)
+ '(package-selected-packages
+   '(cmake-mode magit markdown-mode mode modes move-text multiple-cursors
+		smex))
  '(tool-bar-position 'bottom)
  '(touch-screen-display-keyboard t)
- '(vc-follow-symlinks t)
- '(mc/always-run-for-all t)
- '(truncate-lines t))
+ '(truncate-lines t)
+ '(vc-follow-symlinks t))
 (custom-set-faces
  ;; custom-set-faces was added by Custom.
  ;; If you edit it by hand, you could mess it up, so be careful.
