@@ -9,8 +9,10 @@
      default))
  '(inhibit-startup-screen t)
  '(initial-frame-alist '((fullscreen . maximized)))
+ '(mc/always-run-for-all t)
  '(package-selected-packages
-   '(## gruber-darker-theme magit move-text multiple-cursors smex))
+   '(## gruber-darker-theme ido-completing-read+ magit move-text
+	multiple-cursors smex))
  '(truncate-lines t)
  '(vc-follow-symlinks t))
 (custom-set-faces

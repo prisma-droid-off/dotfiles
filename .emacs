@@ -1,9 +1,4 @@
 ;; -*- lexical-binding: t; -*-
-;;(package-initialize)
-;;(use-package multiple-cursors-core
-;;  :init
-;;  (load "multiple-cursors-core.el")
-;;)
 
 ;; useful key-binds
 
@@ -13,7 +8,7 @@
 ;; M-w copy
 ;; C-k C-w cut
 ;; C-h a (help commands)
-;; C-h ? (general help)
+;; C-h ? (general help) C-h k -- describea key
 ;; C-h d; C-h f (docs function)
 ;; ansi-term (eshell)
 ;; Wdired C-X C-q
@@ -35,6 +30,8 @@
 (menu-bar-mode 0)
 (scroll-bar-mode 0)
 (global-display-line-numbers-mode 1)
+(require 'icomplete)
+(icomplete-mode 1)
 
 ;; IDO
 (setq ido-use-filename-at-point 'guess)
@@ -48,20 +45,25 @@
 ;; move-text
 (move-text-default-bindings)
 
-;; SMEX
-(require 'smex)
-(global-set-key (kbd "M-x") 'smex)
-(global-set-key (kbd "M-X") 'smex-major-mode-commands)
-(global-set-key (kbd "C-c C-c M-x") 'execute-extended-command)
+;; smex
+(use-package smex
+  :bind (("M-x"    . smex)
+	 ("M-X"    . smex-major-mode-commands)
+	 ("C-c C-c M-x" . execute-extended-command)))
 
 ;; keymaps
 (keymap-global-set "C-," 'duplicate-line)
 
 ;; multiple-cursors
-(require 'multiple-cursors)
-(global-set-key (kbd "C-S-c C-S-c") 'mc/edit-lines)
-(global-set-key (kbd "C->") 'mc/mark-next-like-this)
-(global-set-key (kbd "C-<") 'mc/mark-previous-like-this)
-(global-set-key (kbd "C-c C-<") 'mc/mark-all-like-this)
-;; allow to use enter in multi-cursor
-(define-key mc/keymap (kbd "<return>") nil)
+(use-package multiple-cursors
+  :bind (("C-S-c C-S-c" . mc/edit-lines)
+	 ("C->"         . mc/mark-next-like-this)
+	 ("C-<"         . mc/mark-previous-like-this)
+	 ("C-c C-<"     . mc/mark-all-like-this)
+	 ("C-c e l"     . mc/edit-lines)
+	 :map mc/keymap
+	 ("<return>" . nil)))
+
+;; ido-completing-read+
+(use-package ido-completing-read+)
+(ido-ubiquitous-mode 1)

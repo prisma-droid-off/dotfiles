@@ -1,0 +1,54 @@
+;;; -*- coding: utf-8 -*-
+
+;; ----- ido-last-directory-list -----
+(
+ ("/root/projects/" . "cpp/")
+ ("/" . "root/")
+ ("/root/projects/cpp/" . "vedic/")
+ ("/root/" . "projects/")
+ ("/data/data/org.gnu.emacs/files/" . "News/")
+)
+
+;; ----- ido-work-directory-list -----
+(
+ "/root/"
+ "/root/projects/cpp/vedic/"
+ "/root/dotfiles/"
+ "/data/data/org.gnu.emacs/files/"
+)
+
+;; ----- ido-work-file-list -----
+(
+ ".emacs"
+ "main.cpp"
+ "vedic"
+ ".emacs-core.el"
+)
+
+;; ----- ido-dir-file-cache -----
+(
+ ("/root/projects/cpp/vedic/" (27402 9512 949017 42000) "../" "vedic" "./" "main.cpp")
+
+ ("/root/dotfiles/" (27401 64467 259379 467000) ".emacs-core.el" ".config/" "../" ".git/" ".emacs-core.el~" ".emacs.d/" "./" ".emacs")
+
+ ("/root/" (27401 40625 112124 490000) "Music/" "Templates/" ".bash_history" ".emacs-core.el" ".bashrc" ".config/" "Public/" "Documents/" ".ssh/" "../" "Desktop/" "dotfiles/" "Videos/" "Downloads/" ".cache/" ".emacs.d/" "projects/" "./" "Pictures/" ".emacs" ".profile" ".dbus/" ".local/" ".ICEauthority" ".gitconfig" ".gnupg/")
+
+ ("/root/projects/asm/" (27401 27585 284998 350000) "../" "1.elf" "1.o" "./" "1.asm")
+
+ ("/home/" (27376 55664 0 0) "../" "./")
+
+ ("/root/projects/cpp/" (27401 27585 340998 350000) "iptvscan/" "learn/" "../" "vedic/" "./" "socket/")
+
+ ("/root/projects/" (27401 27585 344998 350000) "../" "python/" ".git/" "frida/" "./" "asm/" "cpp/" "projects.md")
+
+ ("/usr/share/emacs/30.1/etc/" (27401 25665 336999 723000) "copyright-assign.txt" "emacs-mail.desktop" "README" "NEWS.22" "enriched.txt" "NEWS.unknown" "ses-example.ses" "DOC" "e/" "ps-prin1.ps" "emacs-buffer.gdb" "TODO" "package-keyring.gpg" "NEWS" "spook.lines" "DEBUG" "NEWS.28" "nxml/" "themes/" "refcards/" "NEWS.24" "NEXTSTEP" "NEWS.27" "PROBLEMS" "AUTHORS" "yow.lines" "emacsclient-mail.desktop" "images/" "srecode/" "publicsuffix.txt.gz" "emacs_lldb.py" "../" "ETAGS.README" "org.gnu.emacs.defaults.gschema.xml" "NEWS.20" "ERC-NEWS" "NEWS.23" "emacsclient.desktop" "CALC-NEWS" "compilation.txt" "NEWS.26" "NEWS.19" "gnus-tut.txt" "EGLOT-NEWS" "emacs.icon" "forms/" "charsets/" "DISTRIB" "future-bug" "MACHINES" "tutorials/" "NEWS.21" "w32-feature.el" "TERMS" "./" "NEWS.29" "schema/" "MH-E-NEWS" "gnus/" "NXML-NEWS" "NEWS.18" "emacs.service" "NEWS.25" "COPYING" "HELLO" "ETAGS.EBNF" "rgb.txt" "edt-user.el" "org/" "NEWS.1-17" "emacs.metainfo.xml" "HISTORY" "ps-prin0.ps" "ORG-NEWS" "grep.txt")
+
+ ("/data/data/org.gnu.emacs/files/" (1795732280765898513 . 1000000000) "#.newsrc-dribble#" ".emacs-core.el" ".bash_history" ".emacs~" "emacs-e0b33b7556c1e2e4bb6955bec80d50641480fbfdee7ed4f1f3f0d407b010473f.pdmp" "#.early-init.el#" ".#.early-init.el" "*scratch*" ".emacs" "News/" ".emacs.d/" "../" "./")
+
+ ("/data/data/org.gnu.emacs/" (1795716436418447232 . 1000000000) "lib" "shared_prefs/" "files/" "code_cache/" "cache/" "../" "./")
+
+ ("/data/data/org.gnu.emacs/files/News/" (1795726060797902962 . 1000000000) "drafts/" "../" "./")
+)
+
+;; ----- ido-unc-hosts-cache -----
+t
