@@ -9,6 +9,8 @@
  '(package-selected-packages '(magit move-text multiple-cursors smex))
  '(tool-bar-position 'bottom)
  '(touch-screen-display-keyboard t)
+ '(vc-follow-symlinks t)
+ '(mc/always-run-for-all t)
  '(truncate-lines t))
 (custom-set-faces
  ;; custom-set-faces was added by Custom.

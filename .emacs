@@ -27,7 +27,6 @@
 
 ;; common settings
 (setq display-line-numbers-type 'relative)
-(add-to-list 'default-frame-alist `(font . "JetBrains Mono-15"))
 
 (setq use-short-answers t)
 (global-display-line-numbers-mode 1)
@@ -36,12 +35,15 @@
 (keymap-global-set "C-," 'duplicate-line)
 
 ;; move-text
-;;(move-text-default-bindings)
+(use-package move-text
+  :config (move-text-default-bindings)
+  :ensure t)
 
 (when os-android
   (setq custom-file "~/.a-emacs-core.el")
   (load custom-file)
-  (tool-bar-mode 1)
+  (modifier-bar-mode)
+  (tool-bar-mode)
   ;; multiple-cursors
   (require 'multiple-cursors)
   (global-set-key (kbd "C-S-c C-S-c") 'mc/edit-lines)
