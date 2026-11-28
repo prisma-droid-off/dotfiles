@@ -14,7 +14,14 @@
 ;; Ref: https://www.gnu.org/software/emacs/manual/html_node/emacs/Wdired.html
 
 ;; OS detection:
+
 (package-initialize)
+(require 'package)
+(add-to-list 'package-archives '("melpa" . "https://melpa.org/packages/") t)
+(dolist (package '(use-package))
+   (unless (package-installed-p package)
+       (package-install package)))
+
 (defvar os-android (string-equal system-type "android") "Running on Android.")
 (defvar os-linux (string-equal system-type "gnu/linux") "Running on Linux.")
 
@@ -29,7 +36,7 @@
 (keymap-global-set "C-," 'duplicate-line)
 
 ;; move-text
-(move-text-default-bindings)
+;;(move-text-default-bindings)
 
 (when os-android
   (setq custom-file "~/.a-emacs-core.el")
@@ -43,8 +50,6 @@
   (global-set-key (kbd "C-c m a") 'mc/mark-all-like-this)
   ;; allow to use enter in multi-cursor
   (define-key mc/keymap (kbd "<return>") nil)
-  (require 'package)
-  (add-to-list 'package-archives '("melpa" . "https://melpa.org/packages/") t)
  )
 
 (when os-linux
@@ -60,14 +65,15 @@
   ;; melpa
   (add-to-list 'package-archives '("melpa" . "https://melpa.org/packages/") t)
 
-  ;; move-text
-  (move-text-default-bindings)
-
   ;; smex
   (use-package smex
     :bind (("M-x"    . smex)
 	   ("M-X"    . smex-major-mode-commands)
-	   ("C-c C-c M-x" . execute-extended-command)))
+	   ("C-c C-c M-x" . execute-extended-command))
+    :ensure t)
+
+  (use-package gruber-darker-theme
+    :ensure t)
 
   ;; keymaps
   (keymap-global-set "C-," 'duplicate-line)
@@ -80,10 +86,12 @@
 	   ("C-c C-<"     . mc/mark-all-like-this)
 	   ("C-c e l"     . mc/edit-lines)
 	   :map mc/keymap
-	   ("<return>" . nil)))
+	   ("<return>" . nil))
+    :ensure t)
 
-  ;; ido-completing-read+
-  (use-package ido-completing-read+)
+;; ido-completing-read+
+  (use-package ido-completing-read+
+    :ensure t)
   (ido-ubiquitous-mode 1)
   (require 'icomplete)
   (icomplete-mode 1)
@@ -95,4 +103,3 @@
   (ido-mode 1)
   
 )
->>>>>>> abb0215 (updated .emacs multi plataform support in the config)

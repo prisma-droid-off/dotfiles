@@ -2,7 +2,12 @@
 
 ;; ----- ido-last-directory-list -----
 (
- ("/root/projects/" . "cpp/")
+ ("/home/prisma_droid/projects/cpp/" . "vedic/")
+ ("/home/prisma_droid/projects/" . "cpp/")
+ ("/home/prisma_droid/dotfiles/.config/" . "i3/")
+ ("/home/prisma_droid/dotfiles/" . ".config/")
+ ("/home/prisma_droid/" . "projects/")
+ ("/root/projects/" . "asm/")
  ("/" . "root/")
  ("/root/projects/cpp/" . "vedic/")
  ("/root/" . "projects/")
@@ -11,28 +16,57 @@
 
 ;; ----- ido-work-directory-list -----
 (
+ "/home/prisma_droid/"
+ "/home/prisma_droid/projects/cpp/vedic/"
+ "/home/prisma_droid/dotfiles/.config/i3/"
+ "/home/prisma_droid/dotfiles/.config/"
  "/root/"
- "/root/projects/cpp/vedic/"
  "/root/dotfiles/"
+ "/root/projects/cpp/vedic/"
  "/data/data/org.gnu.emacs/files/"
 )
 
 ;; ----- ido-work-file-list -----
 (
  ".emacs"
+<<<<<<< HEAD
+ "config"
+=======
  "main.cpp"
  "vedic"
+>>>>>>> 0b5d3fa (improve .emacs config)
  ".emacs-core.el"
 )
 
 ;; ----- ido-dir-file-cache -----
 (
+<<<<<<< HEAD
+ ("/home/prisma_droid/" (27402 58084 286457 759000) ".face" "Public/" "Workdir/" "Documents/" ".claude/" ".bash_history-01909.tmp" "m14x_firmware/" ".cache/" ".bash_history" ".face.icon" ".android/" ".ICEauthority" "Downloads/" ".bashrc" ".fontconfig/" ".pki/" ".config/" ".Xauthority" ".profile" ".inputrc" ".xsession-errors" ".var/" ".overture/" ".xinitrc" ".vscode/" "Desktop/" "projects/" "Videos/" ".ssh/" ".vscode-oss-shared/" ".wget-hsts" ".bash_history-01619.tmp" ".emacs" "./" ".xsession-errors.old" ".bash_aliases" ".dmrc" ".idlerc/" ".npm/" ".gradle/" "Templates/" "dotfiles/" ".java/" "output/" ".gitconfig" ".gnupg/" ".vscode-oss/" ".mozilla/" "Pictures/" ".viminfo" ".bash_history-08166.tmp" ".copilot/" "Music/" ".sudo_as_admin_successful" ".local/" "../" ".emacs-core.el" ".vscode-shared/" ".emacs.d/" ".dotnet/" ".bash_logout")
+=======
  ("/root/projects/cpp/vedic/" (27402 9512 949017 42000) "../" "vedic" "./" "main.cpp")
 
  ("/root/dotfiles/" (27401 64467 259379 467000) ".emacs-core.el" ".config/" "../" ".git/" ".emacs-core.el~" ".emacs.d/" "./" ".emacs")
+>>>>>>> 0b5d3fa (improve .emacs config)
 
- ("/root/" (27401 40625 112124 490000) "Music/" "Templates/" ".bash_history" ".emacs-core.el" ".bashrc" ".config/" "Public/" "Documents/" ".ssh/" "../" "Desktop/" "dotfiles/" "Videos/" "Downloads/" ".cache/" ".emacs.d/" "projects/" "./" "Pictures/" ".emacs" ".profile" ".dbus/" ".local/" ".ICEauthority" ".gitconfig" ".gnupg/")
+ ("/home/prisma_droid/projects/cpp/vedic/" (27401 64148 683452 743000) "main.cpp" "./" "../" "vedic")
 
+<<<<<<< HEAD
+ ("/home/prisma_droid/projects/cpp/" (27401 64148 683452 743000) "learn/" "socket/" "./" "iptvscan/" "../" "vedic/")
+
+ ("/home/prisma_droid/projects/" (27401 64148 683452 743000) "projects.md" "frida/" "python/" "./" "asm/" ".git/" "cpp/" "../")
+
+ ("/home/prisma_droid/dotfiles/.config/i3/" (27401 62945 787495 19000) "config~" "./" "config" "../")
+
+ ("/home/prisma_droid/dotfiles/.config/" (27401 61886 255532 256000) "starship.toml" "i3/" "./" "config" "nvim/" "../")
+
+ ("/home/prisma_droid/dotfiles/" (27401 45162 873986 682000) ".config/" ".emacs" "./" ".emacs-core.el~" ".git/" "#.emacs#" "../" ".emacs-core.el" ".emacs.d/")
+
+ ("/root/dotfiles/" (27401 35056 262321 327000) ".emacs-core.el" ".config/" "../" ".git/" ".emacs.d/" "./" ".emacs")
+
+ ("/root/projects/cpp/vedic/" (27401 30080 208996 566000) "../" "vedic" "./" "main.cpp")
+
+=======
+>>>>>>> 0b5d3fa (improve .emacs config)
  ("/root/projects/asm/" (27401 27585 284998 350000) "../" "1.elf" "1.o" "./" "1.asm")
 
  ("/home/" (27376 55664 0 0) "../" "./")
