@@ -26,16 +26,20 @@
 
 ;; common settings
 (setq display-line-numbers-type 'relative)
-
 (setq use-short-answers t)
 (global-display-line-numbers-mode 1)
+
+;; set BASH as default shell for ansi-term and EVERYTHING.
+(setq explicit-shell-file-name "/bin/bash")
+(setq shell-file-name "bash")
+(setenv "SHELL" "/bin/bash")
 
 ;; keymaps
 (keymap-global-set "C-," 'duplicate-line)
 
 ;; move-text
 (use-package move-text
-cc  :config (move-text-default-bindings)
+  :config (move-text-default-bindings)
   :ensure t)
 
 ;; packages that don't require setup.

@@ -12,8 +12,8 @@
  '(initial-frame-alist '((fullscreen . maximized)))
  '(mc/always-run-for-all t)
  '(package-selected-packages
-   '(## gruber-dark-theme gruber-darker gruber-darker-theme
-	ido-completing-read+ magit move-text multiple-cursors smex))
+   '(cmake-mode gruber-darker-theme ido-completing-read+ lua-mode magit
+		markdown-mode move-text multiple-cursors smex))
  '(truncate-lines t)
  '(vc-follow-symlinks t))
 (custom-set-faces

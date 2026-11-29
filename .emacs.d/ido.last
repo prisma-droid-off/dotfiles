@@ -16,13 +16,13 @@
 
 ;; ----- ido-work-directory-list -----
 (
+ "/root/"
  "/home/prisma_droid/dotfiles/"
  "/home/prisma_droid/dotfiles/.emacs.d/"
  "/home/prisma_droid/"
  "/home/prisma_droid/projects/cpp/vedic/"
  "/home/prisma_droid/dotfiles/.config/i3/"
  "/home/prisma_droid/dotfiles/.config/"
- "/root/"
  "/root/dotfiles/"
  "/root/projects/cpp/vedic/"
  "/data/data/org.gnu.emacs/files/"
@@ -38,11 +38,11 @@
 
 ;; ----- ido-dir-file-cache -----
 (
+ ("/root/" (27401 40625 112124 490000) "Music/" "Templates/" ".bash_history" ".emacs-core.el" ".bashrc" ".config/" "Public/" "Documents/" ".ssh/" "../" "Desktop/" "dotfiles/" "Videos/" "Downloads/" ".cache/" ".emacs.d/" "projects/" "./" "Pictures/" ".emacs" ".profile" ".dbus/" ".local/" ".ICEauthority" ".gitconfig" ".gnupg/")
+
  ("/home/prisma_droid/dotfiles/" (27403 502 774178 198000) ".config/" ".a-emacs-core.el" "README.md" ".emacs" "./" ".emacs-core.el~" ".git/" "../" ".emacs-core.el" ".emacs.d/")
 
  ("/home/prisma_droid/dotfiles/.emacs.d/" (27403 598 374174 838000) ".gitignore" "ido.last" "./" "early-init.el" "../")
-
- ("/root/" (27402 1637 169321 930000))
 
  ("/home/prisma_droid/dotfiles/.config/i3/" (27402 867 775373 488000) "config~" "./" "config" "../")
 
