@@ -12,8 +12,10 @@
  '(initial-frame-alist '((fullscreen . maximized)))
  '(mc/always-run-for-all t)
  '(package-selected-packages
-   '(cmake-mode gruber-darker-theme ido-completing-read+ lua-mode magit
-		markdown-mode move-text multiple-cursors smex))
+   '(cmake-mode company company-mode dumb-jump gruber-darker-theme
+		ido-completing-read+ lua-mode magit markdown-mode
+		move-text multiple-cursors smex yasnippet
+		yasnippet-snippets))
  '(truncate-lines t)
  '(vc-follow-symlinks t))
 (custom-set-faces

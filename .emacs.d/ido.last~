@@ -2,12 +2,15 @@
 
 ;; ----- ido-last-directory-list -----
 (
+ ("/home/prisma/projects/" . "python/")
+ ("/home/prisma/" . "projects/")
+ ("/root/projects/python/" . "tutorial/")
  ("/home/prisma_droid/projects/cpp/" . "vedic/")
  ("/home/prisma_droid/projects/" . "cpp/")
  ("/home/prisma_droid/dotfiles/.config/" . "i3/")
  ("/home/prisma_droid/dotfiles/" . ".config/")
  ("/home/prisma_droid/" . "dotfiles/")
- ("/root/projects/" . "asm/")
+ ("/root/projects/" . "python/")
  ("/" . "root/")
  ("/root/projects/cpp/" . "vedic/")
  ("/root/" . "projects/")
@@ -16,13 +19,16 @@
 
 ;; ----- ido-work-directory-list -----
 (
+ "/home/prisma/"
+ "/home/prisma/projects/python/"
+ "/root/projects/python/"
+ "/root/"
  "/home/prisma_droid/dotfiles/"
  "/home/prisma_droid/dotfiles/.emacs.d/"
  "/home/prisma_droid/"
  "/home/prisma_droid/projects/cpp/vedic/"
  "/home/prisma_droid/dotfiles/.config/i3/"
  "/home/prisma_droid/dotfiles/.config/"
- "/root/"
  "/root/dotfiles/"
  "/root/projects/cpp/vedic/"
  "/data/data/org.gnu.emacs/files/"
@@ -31,6 +37,7 @@
 ;; ----- ido-work-file-list -----
 (
  ".emacs"
+ "vedic.py"
  ".gitignore"
  "config"
  ".emacs-core.el"
@@ -38,11 +45,21 @@
 
 ;; ----- ido-dir-file-cache -----
 (
+ ("/home/prisma/" (27404 20416 12674 675000) ".a-emacs-core.el" ".bash_logout" ".bash_history" ".emacs-core.el" ".bashrc" ".face" ".config/" "../" "dotfiles/" ".python_history" ".vimrc" ".sudo_as_admin_successful" ".emacs.d/" "projects/" "./" ".emacs" ".profile" ".face.icon")
+
+ ("/home/prisma/projects/python/" (27404 20484 272674 626000) "tutorial/" "../" ".#vedic.py" "./" "vedic.py" "#vedic.py#" "vedic.py~")
+
+ ("/home/prisma/dotfiles/" (27404 14713 72660 514000) ".a-emacs-core.el" ".emacs-core.el" ".config/" "../" ".vimrc" ".git/" ".emacs-core.el~" ".emacs.d/" "./" ".emacs" "README.md")
+
+ ("/home/prisma/projects/" (27401 27585 344998 350000) "../" "python/" ".git/" "frida/" "./" "asm/" "cpp/" "projects.md")
+
+ ("/root/projects/python/tutorial/" (27401 27585 344998 350000) "tutorial/" "../" "./" "scrapy.cfg")
+
+ ("/root/projects/python/" (27403 37442 224196 541000) "tutorial/" "../" "./" "vedic.py" "vedic.py~")
+
  ("/home/prisma_droid/dotfiles/" (27403 502 774178 198000) ".config/" ".a-emacs-core.el" "README.md" ".emacs" "./" ".emacs-core.el~" ".git/" "../" ".emacs-core.el" ".emacs.d/")
 
  ("/home/prisma_droid/dotfiles/.emacs.d/" (27403 598 374174 838000) ".gitignore" "ido.last" "./" "early-init.el" "../")
-
- ("/root/" (27402 1637 169321 930000))
 
  ("/home/prisma_droid/dotfiles/.config/i3/" (27402 867 775373 488000) "config~" "./" "config" "../")
 

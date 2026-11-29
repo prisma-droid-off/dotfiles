@@ -2,12 +2,16 @@
 
 ;; ----- ido-last-directory-list -----
 (
+ ("/home/prisma/projects/cpp/" . "vedic/")
+ ("/home/prisma/projects/" . "cpp/")
+ ("/home/prisma/" . "projects/")
+ ("/root/projects/python/" . "tutorial/")
  ("/home/prisma_droid/projects/cpp/" . "vedic/")
  ("/home/prisma_droid/projects/" . "cpp/")
  ("/home/prisma_droid/dotfiles/.config/" . "i3/")
  ("/home/prisma_droid/dotfiles/" . ".config/")
  ("/home/prisma_droid/" . "dotfiles/")
- ("/root/projects/" . "asm/")
+ ("/root/projects/" . "python/")
  ("/" . "root/")
  ("/root/projects/cpp/" . "vedic/")
  ("/root/" . "projects/")
@@ -16,6 +20,10 @@
 
 ;; ----- ido-work-directory-list -----
 (
+ "/home/prisma/projects/cpp/vedic/"
+ "/home/prisma/projects/python/"
+ "/home/prisma/"
+ "/root/projects/python/"
  "/root/"
  "/home/prisma_droid/dotfiles/"
  "/home/prisma_droid/dotfiles/.emacs.d/"
@@ -30,6 +38,8 @@
 
 ;; ----- ido-work-file-list -----
 (
+ "main.cpp"
+ "vedic.py"
  ".emacs"
  ".gitignore"
  "config"
@@ -38,7 +48,21 @@
 
 ;; ----- ido-dir-file-cache -----
 (
- ("/root/" (27401 40625 112124 490000) "Music/" "Templates/" ".bash_history" ".emacs-core.el" ".bashrc" ".config/" "Public/" "Documents/" ".ssh/" "../" "Desktop/" "dotfiles/" "Videos/" "Downloads/" ".cache/" ".emacs.d/" "projects/" "./" "Pictures/" ".emacs" ".profile" ".dbus/" ".local/" ".ICEauthority" ".gitconfig" ".gnupg/")
+ ("/home/prisma/projects/cpp/vedic/" (27404 28567 301810 862000) "../" "vedic" "./" "main.cpp")
+
+ ("/home/prisma/projects/cpp/" (27401 27585 340998 350000) "iptvscan/" "learn/" "../" "vedic/" "./" "socket/")
+
+ ("/home/prisma/projects/python/" (27404 27646 521811 520000) "tutorial/" "../" "./" "vedic.py" "vedic.py~")
+
+ ("/home/prisma/dotfiles/" (27404 27873 797811 358000) ".a-emacs-core.el" ".emacs-core.el" ".config/" "../" ".vimrc" ".git/" ".emacs-core.el~" ".emacs.d/" "./" ".emacs" "README.md")
+
+ ("/home/prisma/" (27404 20416 12674 675000) ".a-emacs-core.el" ".bash_logout" ".bash_history" ".emacs-core.el" ".bashrc" ".face" ".config/" "../" "dotfiles/" ".python_history" ".vimrc" ".sudo_as_admin_successful" ".emacs.d/" "projects/" "./" ".emacs" ".profile" ".face.icon")
+
+ ("/home/prisma/projects/" (27401 27585 344998 350000) "../" "python/" ".git/" "frida/" "./" "asm/" "cpp/" "projects.md")
+
+ ("/root/projects/python/tutorial/" (27401 27585 344998 350000) "tutorial/" "../" "./" "scrapy.cfg")
+
+ ("/root/projects/python/" (27403 37442 224196 541000) "tutorial/" "../" "./" "vedic.py" "vedic.py~")
 
  ("/home/prisma_droid/dotfiles/" (27403 502 774178 198000) ".config/" ".a-emacs-core.el" "README.md" ".emacs" "./" ".emacs-core.el~" ".git/" "../" ".emacs-core.el" ".emacs.d/")
 

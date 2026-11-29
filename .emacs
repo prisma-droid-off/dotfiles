@@ -10,7 +10,9 @@
 ;; C-h ? (general help) C-h k -- describea key
 ;; C-h d; C-h f (docs function)
 ;; shell, eshell, ansi-term
+;; install devdocs-lookup
 ;; Wdired C-X C-q
+;; generate TAGS ctags -e -R .
 ;; Ref: https://www.gnu.org/software/emacs/manual/html_node/emacs/Wdired.html
 
 ;; initial setup
@@ -37,13 +39,32 @@
 ;; keymaps
 (keymap-global-set "C-," 'duplicate-line)
 
+;; dumb-jump
+(use-package dumb-jump
+  :ensure t
+  :custom
+  (dumb-jump-prefer-searcher 'rg)
+  (xref-show-definitions-function #'consult-xref)
+  :config
+    (add-hook 'xref-backend-functions #'dumb-jump-xref-activate))
+
 ;; move-text
 (use-package move-text
   :config (move-text-default-bindings)
   :ensure t)
 
+;; company
+(use-package company
+  :config (require 'company) (global-company-mode)
+  :ensure t)
+
+;; yasnippet
+(use-package yasnippet
+  :config (require 'yasnippet) (yas-global-mode 1)
+  :ensure t)
+
 ;; packages that don't require setup.
-(dolist (mode '(cmake-mode lua-mode markdown-mode))
+(dolist (mode '(yasnippet-snippets cmake-mode lua-mode markdown-mode))
   (unless (package-installed-p mode)
   (package-install mode)))
 
@@ -59,7 +80,7 @@
   (interactive)
   (toggle-word-wrap)
   (global-visual-line-mode)
-  (toggle-truncate-lines 0)
+  (toggle-truncate-lines)
   )
 
 (when os-android
